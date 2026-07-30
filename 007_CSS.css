@@ -1,0 +1,133 @@
+body {
+    font-family: arial, sans-serif;
+    background-color:black;
+    Margin: 20px;
+    background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)),
+     url("https://s2.glbimg.com/n58Ti3QmpY_0PRrvlCx6Vypx9tM=/512x320/smart/e.glbimg.com/og/ed/f/original/2015/11/10/bond-gun-roll.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    Color: white;
+    Text-align: center;
+    border-bottom: 3px solid gold;
+    display: inline-block;
+}
+
+img {
+    display: block;
+    margin: auto;
+    width: 250px;
+    border: 1px solid gold;
+    border-radius: 10px;
+}
+
+p {
+    line-height: 1.8;
+    color: white;
+}
+
+a {
+    color: gold;
+}
+
+form {
+    background-color: #222;
+    color: white;
+    padding: 15px;
+    border: 1px solid var(--gold);
+}
+
+ol {
+    Color: white;
+}
+
+h2 {
+    color: white;
+}
+.Resumo {
+    Color: gray;
+    max-width: 700px;
+}
+.Juntar {
+    Display: flex;
+    gap: 30px;
+    align-items: center;
+}
+:root {
+    --gold: gold;
+
+}
+.Cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    Margin-top: 20px;
+}
+.Card {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border: 2px solid var(--gold);
+    width: 250px;
+    border-radius: 12px;
+    Text-align: center;
+    transition: 0.3s;
+}   
+.Card:hover {
+    transform: translatey(-8px);
+    box-shadow: 0 0 15px var(--gold);
+    Border-color: white;
+}
+.Card h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+.Card p {
+    color: #ddd;
+    line-height: 1.6;
+}
+.Foto {
+    opacity: 0;
+    transition: 0.4s;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+.Card:hover .Foto {
+    opacity: 1;
+    max-height: 300px;
+}
+.Menu {
+    display: flex;
+    margin-bottom: 30px;
+    justify-content: center;
+    gap: 30px;
+}
+.Menu a {
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.Menu a:hover {
+    color: white;
+
+}
+.Menu ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+@media (max-width: 768px) {
+    .Juntar {
+        flex-direction: column;
+        text-align: center;
+    }
+    .Cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
